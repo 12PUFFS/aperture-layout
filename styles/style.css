@@ -1,9 +1,11 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 :root {
+  --main-block-color: black;
   --main-bg-color: #181818;
   --main-text-color: #ffffff;
 }
@@ -11,7 +13,7 @@
 body {
   font-family: Poppins;
   font-weight: 400;
-  background: var(--main-bg-color);
+  background: var(--main-block-color);
   color: var(--main-text-color);
   line-height: 20px;
 }
@@ -56,12 +58,15 @@ li {
   height: 90px;
   display: flex;
   align-items: center;
+  padding-left: 32px;
+  padding-right: 20px;
 }
 
 button {
   font-size: 20px;
   padding: 13px 20px;
   border-radius: 35px;
+  border: none;
 }
 
 .banner-hero {
@@ -72,18 +77,19 @@ button {
   height: 716px;
   background-repeat: no-repeat;
   position: relative;
-  border-bottom: 1px solid red;
+  /* border-bottom: 1px solid red; */
 }
 
 .banner-hero_text {
   position: absolute;
-  bottom: 70px;
+  bottom: 60px;
   left: 50%;
   transform: translateX(-50%);
   line-height: 20px;
-  width: 580px;
+  width: 600px;
   margin-bottom: 4px;
-  overflow: hidden;
+  padding: 20px 10px 10px 10px;
+  /* overflow: hidden; */
   text-align: center;
 }
 
@@ -92,6 +98,7 @@ button {
   letter-spacing: 2px;
   font-size: 14px;
   color: #c0c0c0;
+  text-transform: uppercase;
 }
 
 .banner-hero_text h1 {
@@ -115,4 +122,41 @@ button {
   width: 100%;
   right: 40px;
   gap: 16px;
+  display: flex;
+  height: 16px;
+}
+
+img {
+  display: block;
+}
+
+.icon-item img {
+  padding-right: 6px;
+}
+
+.icon-item {
+  display: flex;
+  /* border: 1px solid red; */
+  align-items: center;
+}
+
+.icon-item .icon-text {
+  /* position: relative; */
+  padding-bottom: 5px;
+}
+
+.icon-item .icon-text {
+  /* position: absolute; */
+  bottom: 5px;
+  font-size: 12px;
+}
+
+section {
+  background: var(--main-block-color);
+}
+
+.whatwedo {
+  border: 1px solid;
+  margin-top: 120px;
+  margin-bottom: 100px;
 }
